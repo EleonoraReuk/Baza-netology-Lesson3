@@ -23,7 +23,7 @@ public:
 int main() {
 	ifstream inFile("in.txt");
 	if (!inFile.is_open()) {
-		cerr << "Îøèáêà îòêðûòèÿ ôàéëà in.txt" << endl;
+		cerr << "ÐžÑˆÐ¸Ð±ÐºÐ° Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¸Ñ Ñ„Ð°Ð¹Ð»Ð° in.txt" << endl;
 		return 1;
 	}
 
@@ -50,7 +50,7 @@ int main() {
 
 	ofstream outFile("out.txt");
 	if (!outFile.is_open()) {
-		cerr << "Îøèáêà îòêðûòèÿ ôàéëà out.txt" << endl;
+		cerr << "ÐžÑˆÐ¸Ð±ÐºÐ° Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¸Ñ Ñ„Ð°Ð¹Ð»Ð° out.txt" << endl;
 
 		for (int i = 0; i < N; i++) {
 			delete addresses[i];
