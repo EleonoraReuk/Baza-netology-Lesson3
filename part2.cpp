@@ -44,12 +44,12 @@ int main() {
 	ofstream outputFile("out.txt");
 
 	if (!inputFile.is_open()) {
-		cerr << "Îøèáêà îòêðûòèÿ ôàéëà in.txt" << endl;
+		cerr << "ÐžÑˆÐ¸Ð±ÐºÐ° Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¸Ñ Ñ„Ð°Ð¹Ð»Ð° in.txt" << endl;
 		return 1;
 	}
 
 	if (!outputFile.is_open()) {
-		cerr << "Îøèáêà îòêðûòèÿ ôàéëà out.txt" << endl;
+		cerr << "ÐžÑˆÐ¸Ð±ÐºÐ° Ð¾Ñ‚ÐºÑ€Ñ‹Ñ‚Ð¸Ñ Ñ„Ð°Ð¹Ð»Ð° out.txt" << endl;
 		return 1;
 	}
 
